@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox id="Panier" fx:id="Panier" alignment="TOP_CENTER" maxWidth="1.7976931348623157E308" onDragDone="#onHelloButtonClick" onDragDropped="#onHelloButtonClick" prefHeight="341.0" prefWidth="470.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.panierclient.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Button minHeight="-Infinity" onAction="#onHelloButtonClick" prefHeight="33.0" prefWidth="85.0" text="PanierClient" textFill="#000000fc" VBox.vgrow="ALWAYS">
+      <padding>
+         <Insets top="12.0" />
+      </padding>
+      <VBox.margin>
+         <Insets top="20.0" />
+      </VBox.margin></Button>
+   <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="96.0" text="Panier" textAlignment="CENTER" visible="false" />
+
+    <Label fx:id="welcomeText" cacheShape="false" centerShape="false" disable="true" focusTraversable="false" opacity="0.2" prefHeight="23.0" prefWidth="0.0" scaleShape="false" underline="true" visible="false">
+      <VBox.margin>
+         <Insets top="20.0" />
+      </VBox.margin></Label>
+   <Region id="Panier" prefHeight="133.0" prefWidth="460.0">
+      <effect>
+         <Bloom />
+      </effect>
+   </Region>
+   <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="123.0" visible="false" />
+   <CheckBox mnemonicParsing="false" prefHeight="268.0" prefWidth="0.0" visible="false">
+      <font>
+         <Font />
+      </font>
+   </CheckBox>
+   <CheckBox mnemonicParsing="false" visible="false">
+      <font>
+         <Font />
+      </font>
+   </CheckBox>
+   <CheckBox mnemonicParsing="false" visible="false" />
+   <Button mnemonicParsing="false" text="Button" visible="false" />
+</VBox>
